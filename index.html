@@ -426,30 +426,17 @@
     <section class="section maalaw" id="maalaw">
       <div class="maalaw-glow" aria-hidden="true"></div>
       <div class="container maalaw-inner">
-        <div class="maalaw-trophy" aria-hidden="true" data-reveal>
-          <svg viewBox="0 0 200 240" class="trophy">
-            <defs>
-              <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#f2dfae"/>
-                <stop offset="35%" stop-color="#cfa85f"/>
-                <stop offset="60%" stop-color="#8c6a2f"/>
-                <stop offset="100%" stop-color="#e6cf9c"/>
-              </linearGradient>
-              <linearGradient id="gold2" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#e6cf9c"/>
-                <stop offset="100%" stop-color="#a67f3d"/>
-              </linearGradient>
-            </defs>
-            <circle cx="100" cy="115" r="88" fill="none" stroke="rgba(230,207,156,.18)" stroke-width="1"/>
-            <circle cx="100" cy="115" r="72" fill="none" stroke="rgba(230,207,156,.1)" stroke-width="1"/>
-            <path d="M64 46h72v34c0 26-16 44-36 44S64 106 64 80V46Z" fill="url(#gold)" stroke="#7a5a26" stroke-width="1.5"/>
-            <path d="M64 58H46c0 22 8 36 26 38M136 58h18c0 22-8 36-26 38" fill="none" stroke="url(#gold2)" stroke-width="5" stroke-linecap="round"/>
-            <rect x="93" y="122" width="14" height="26" fill="url(#gold2)"/>
-            <path d="M78 152h44l-6 14H84l-6-14Z" fill="url(#gold)"/>
-            <rect x="66" y="166" width="68" height="10" rx="3" fill="url(#gold2)"/>
-            <rect x="58" y="176" width="84" height="12" rx="4" fill="url(#gold)"/>
-            <path d="M100 58l4.7 9.5 10.5 1.5-7.6 7.4 1.8 10.4L100 82l-9.4 4.8 1.8-10.4-7.6-7.4 10.5-1.5L100 58Z" fill="#3a2a12" opacity=".55"/>
-          </svg>
+        <div class="maalaw-trophy" data-reveal>
+          <figure class="trophy-frame">
+            <img
+              src="assets/trophy.jpg"
+              alt="Trophée Maalaw, distinction du Gala Chic &amp; Glamour"
+              width="620"
+              height="880"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
         </div>
 
         <div class="maalaw-copy">
@@ -962,15 +949,31 @@
 
       <footer class="site-footer">
         <div class="container footer-inner">
-          <a class="brand brand--footer" href="#top" aria-label="Retour en haut">
-            <span class="brand-mark" aria-hidden="true">G</span>
-            <span class="brand-text">
-              <strong>Gala Chic &amp; Glamour</strong>
-              <span>6<sup>e</sup> édition · Dakar 2027</span>
-            </span>
-          </a>
-          <p class="footer-credit">Dossier de partenariat · Direction Mat’Event</p>
-          <a class="back-to-top" href="#top">Retour en haut <span aria-hidden="true">↑</span></a>
+          <div class="footer-logos">
+            <img
+              class="footer-logo footer-logo--matevent"
+              src="assets/logo-matevent.png"
+              alt="Mat’Event"
+              width="360"
+              height="395"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="footer-logos-sep" aria-hidden="true"></span>
+            <img
+              class="footer-logo footer-logo--chic"
+              src="assets/logo-chic-glamour.png"
+              alt="Chic &amp; Glamour"
+              width="964"
+              height="625"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="footer-meta">
+            <p class="footer-credit">Dossier de partenariat · Direction Mat’Event</p>
+            <a class="back-to-top" href="#top">Retour en haut <span aria-hidden="true">↑</span></a>
+          </div>
         </div>
       </footer>
     </section>

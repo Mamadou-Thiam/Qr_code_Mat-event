@@ -1365,10 +1365,28 @@ body.menu-open { overflow: hidden; }
 
 .maalaw-trophy { display: flex; justify-content: center; }
 
-.trophy {
-  width: clamp(210px, 25vw, 310px);
+.trophy-frame {
+  position: relative;
+  width: clamp(230px, 26vw, 330px);
+  margin: 0;
+  padding: 10px;
+  border: 1px solid rgba(230, 207, 156, 0.34);
+  background: linear-gradient(180deg, rgba(230, 207, 156, 0.1), rgba(230, 207, 156, 0.015));
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(230, 207, 156, 0.06);
+}
+
+.trophy-frame::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(230, 207, 156, 0.16);
+  pointer-events: none;
+}
+
+.trophy-frame img {
+  width: 100%;
   height: auto;
-  filter: drop-shadow(0 24px 70px rgba(201, 164, 92, 0.18));
+  filter: saturate(1.04) contrast(1.02);
 }
 
 .maalaw-copy { max-width: 630px; }
@@ -2285,21 +2303,51 @@ body.menu-open { overflow: hidden; }
   position: relative;
   z-index: 1;
   margin-top: clamp(3.6rem, 6vw, 5.4rem);
-  padding: 1.5rem 0;
+  padding: clamp(2.2rem, 4vw, 3.2rem) 0 1.6rem;
   border-top: 1px solid rgba(230, 207, 156, 0.14);
 }
 
 .footer-inner {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 1.4rem 2rem;
+  gap: clamp(1.6rem, 3vw, 2.3rem);
 }
 
-.brand--footer .brand-mark { width: 38px; height: 38px; font-size: 1.1rem; }
-.brand--footer .brand-text strong { font-size: 0.62rem; }
-.brand--footer .brand-text span { font-size: 0.54rem; }
+.footer-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.4rem, 3.4vw, 2.6rem);
+}
+
+.footer-logo {
+  width: auto;
+  opacity: 0.92;
+  filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.45));
+  transition: opacity 0.35s var(--ease), transform 0.35s var(--ease);
+}
+
+.footer-logo--matevent { height: clamp(64px, 7vw, 96px); }
+.footer-logo--chic { height: clamp(58px, 6.2vw, 84px); }
+
+.footer-logo:hover { opacity: 1; transform: translateY(-2px); }
+
+.footer-logos-sep {
+  width: 1px;
+  height: 56px;
+  background: linear-gradient(180deg, transparent, rgba(230, 207, 156, 0.38), transparent);
+}
+
+.footer-meta {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding-top: clamp(1.2rem, 2vw, 1.6rem);
+  border-top: 1px solid rgba(230, 207, 156, 0.12);
+}
 
 .footer-credit {
   font-size: 0.56rem;
@@ -2362,7 +2410,7 @@ body.menu-open { overflow: hidden; }
 
   .maalaw-inner { grid-template-columns: 1fr; gap: 2.5rem; }
   .maalaw-trophy { justify-content: flex-start; }
-  .trophy { width: clamp(180px, 32vw, 250px); }
+  .trophy-frame { width: clamp(210px, 32vw, 280px); }
 
   .italy-grid { grid-template-columns: 1fr; gap: 3rem; }
   .italy-media { max-width: 680px; }
@@ -2465,7 +2513,7 @@ body.menu-open { overflow: hidden; }
   .contact-events { flex-direction: column; align-items: flex-start; gap: 1.1rem; }
   .contact-sep { display: none; }
 
-  .footer-inner { flex-direction: column; align-items: center; text-align: center; }
+  .footer-logos-sep { height: 46px; }
 
   .visibility-table { min-width: 0; display: block; }
   .visibility-table thead { display: none; }
@@ -2534,6 +2582,9 @@ body.menu-open { overflow: hidden; }
 
   .maalaw-trophy { justify-content: center; }
   .maalaw-quote { font-size: 1.35rem; }
+
+  .footer-meta { flex-direction: column; align-items: center; text-align: center; gap: 0.9rem; }
+  .footer-logos-sep { height: 40px; }
 
   .italy-media { aspect-ratio: 4 / 4.4; min-height: 360px; }
   .italy-fig--overlap { border-width: 6px; }
